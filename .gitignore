@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+*.log
+
+# Node/Frontend
+node_modules/
+dist/
+build/
+
+# OS/IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data (приклади невеликі можна лишити)
+*.sqlite
+*.db
